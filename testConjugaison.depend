@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1709726299 source:c:\users\user\documents\testconjugaison\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<String.h>
+	<ctype.h>
+	"fonctions.h"
+
+1709725647 c:\users\user\documents\testconjugaison\fonctions.h
+
+1714119748 source:c:\users\thierno oumar\desktop\testconjugaison\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<String.h>
+	<ctype.h>
+	"fonctions.h"
+	<conio.h>
+
+1713321511 c:\users\thierno oumar\desktop\testconjugaison\fonctions.h
+
+1716157068 source:c:\users\sall abdoulaye\desktop\testconjugaison\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<String.h>
+	<ctype.h>
+	"fonctions.h"
+	<conio.h>
+
+1716396380 c:\users\sall abdoulaye\desktop\testconjugaison\fonctions.h
+
